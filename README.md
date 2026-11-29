@@ -39,8 +39,8 @@ A personal project implementing the classic Snake game: steer the snake to eat a
 
 ### Installation & Run
 ```bash
-git clone https://github.com/patricnilackshan/snake-game-java.git
-cd snake-game-java
+git clone https://github.com/patricnilackshan/Snake-Game-Java.git
+cd Snake-Game-Java
 
 # Option 1: run the prebuilt JAR (Java 17+)
 java -jar SnakeGame.jar
@@ -69,7 +69,7 @@ The `--release 17` flag keeps the JAR runnable on any Java 17+ runtime (17 is a 
 ## Project Structure
 
 ```
-snake-game-java/
+Snake-Game-Java/
 ├── src/com/patric/
 │   ├── SnakeGame.java    # Entry point
 │   ├── GameFrame.java    # Game window (JFrame)

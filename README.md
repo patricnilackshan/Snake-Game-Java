@@ -34,7 +34,7 @@ A personal project implementing the classic Snake game: steer the snake to eat a
 ## Getting Started
 
 ### Prerequisites
-- To run the committed `SnakeGame.jar`: Java 25 or newer (the JAR's classes were compiled for Java 25)
+- To run the committed `SnakeGame.jar`: Java 17 or newer (built with `--release 17`)
 - To build from source: JDK 14 or newer
 
 ### Installation & Run
@@ -42,22 +42,22 @@ A personal project implementing the classic Snake game: steer the snake to eat a
 git clone https://github.com/patricnilackshan/snake-game-java.git
 cd snake-game-java
 
-# Option 1: run the prebuilt JAR (Java 25+)
+# Option 1: run the prebuilt JAR (Java 17+)
 java -jar SnakeGame.jar
 
 # Option 2: compile and run from source (JDK 14+)
-javac -d bin src/com/patric/*.java
+javac --release 17 -d bin src/com/patric/*.java
 java -cp bin com.patric.SnakeGame
 ```
 
 ### Building the JAR
 ```bash
-javac -d bin src/com/patric/*.java
+javac --release 17 -d bin src/com/patric/*.java
 cd bin
 jar cvfm ../SnakeGame.jar ../MANIFEST.MF com/patric/*.class
 ```
 
-To produce a JAR that runs on an older JRE, add `--release <version>` (14 or later) to the `javac` command.
+The `--release 17` flag keeps the JAR runnable on any Java 17+ runtime (17 is a widely deployed LTS release). Lower it (14 or later) for older runtimes.
 
 ## Usage
 
